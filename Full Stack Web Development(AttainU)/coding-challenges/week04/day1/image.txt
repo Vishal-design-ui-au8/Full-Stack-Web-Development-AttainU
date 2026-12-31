@@ -1,0 +1,20 @@
+Q-1:-
+   1st image is better than second image due to consistency,here signin box and sigin button should be asserted together without contradiction in 
+   either second image there is a contradiction at siginbox and signin button.
+
+
+Q-2:-
+   2nd image is better than 1st image because showing error is better than providing information to fill out the field.
+
+Q-3:-
+   2nd image is better than 1st image because the pattern of the button in the top looks in an efficient manner and formattible manner and in 
+   other case present mobiles doe not need buttons at the bottom of the mobile and they too finger display so if it is bottom it may be display 
+   issue.
+
+q-4:-
+   2nd image is better than 1st image eventhough there is a gap between the tags the user will face difficulty to select the tag.
+    so it should be more readible from the user.
+
+Q-5:-
+   1st image is better than 2nd image because first time users can easily opt the radio buttons than the dropdown list so user can easily opt at the 
+   selected point.

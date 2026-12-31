@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,kBAAkB,CAAC;EACjB,MAAM,EAAE,eAAe;EACvB,aAAa,EAAE,GAAG;EAClB,KAAK,EAAE,GAAG;EACV,OAAO,EAAE,IAAI;EACb,cAAc,EAAE,MAAM;EACtB,eAAe,EAAE,YAAY;EAC7B,OAAO,EAAE,IAAI;CACd;;AAED,AAAA,aAAa,CAAC;EACZ,OAAO,EAAE,IAAI;EACb,eAAe,EAAE,YAAY;CAI9B;;AAND,AAGE,aAHW,CAGX,GAAG,CAAC;EACA,aAAa,EAAE,GAAG;CACrB",
+    "sources": [
+        "ReviewUser.module.scss"
+    ],
+    "names": [],
+    "file": "ReviewUser.module.css"
+}

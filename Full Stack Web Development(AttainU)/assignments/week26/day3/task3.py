@@ -1,0 +1,2 @@
+the user communicates with the computer using words or characters that are generally typed using the keyboard or picked from display
+menus. In a GUI system, the user uses a mouse to point at pictures, called icons, that represent files, procedures, etc

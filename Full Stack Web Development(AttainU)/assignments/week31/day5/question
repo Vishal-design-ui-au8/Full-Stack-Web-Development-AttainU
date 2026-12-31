@@ -1,0 +1,6 @@
+Object Oriented NodeJs
+
+With reference to the ongoing full stack application requirement is to convert all the mongodb call into object oriented form like put all db query in separate file and function calling in separate file.
+
+Fullstack code: https://github.com/attainu/ramanujan/tree/main/fullstack
+OO code: https://github.com/attainu/ramanujan/tree/main/oo_nodejs

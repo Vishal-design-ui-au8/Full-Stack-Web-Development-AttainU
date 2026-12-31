@@ -1,0 +1,17 @@
+.container {
+  width: 24%;
+  margin: 1rem 0.5%;
+  display: inline-block;
+  border: solid 1px black;
+  padding: 1rem;
+  strong {
+      display: block;
+      span {
+          font-weight: 400;
+      }
+  }
+  button {
+      margin: 1rem 0;
+      font-size: 0.875rem;
+  }
+}

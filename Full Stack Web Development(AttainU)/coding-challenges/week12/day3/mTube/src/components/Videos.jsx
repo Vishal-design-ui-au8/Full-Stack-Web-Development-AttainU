@@ -1,0 +1,19 @@
+import React from "react";
+import VideoListItem from "./VideoListItem";
+import { CardDeck } from "reactstrap";
+
+const Videos = ({ videos, mode = "trending" }) => {
+  return (
+    <CardDeck style={{ padding: "10px" }}>
+      {videos.map(video => (
+        <VideoListItem 
+          key={mode === "search" ? video.id.videoId : video.id}
+          video={video} 
+          mode={mode} 
+        />
+      ))}
+    </CardDeck>
+  );
+};
+
+export default Videos;

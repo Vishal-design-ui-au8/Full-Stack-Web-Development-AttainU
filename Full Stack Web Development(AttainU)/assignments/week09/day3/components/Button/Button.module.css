@@ -1,0 +1,13 @@
+.colored {
+    background-color: hsl(236, 72%, 79%);
+    color: white;
+}
+
+.white {
+    background-color: white;
+    color: hsl(236, 72%, 79%);
+}
+
+.btn {
+    border: none;
+}

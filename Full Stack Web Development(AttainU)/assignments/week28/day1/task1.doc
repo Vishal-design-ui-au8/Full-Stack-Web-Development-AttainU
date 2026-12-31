@@ -1,0 +1,19 @@
+components to design a bookmyshow:-
+
+1)server
+2)DB
+3)app and website
+     
+        -> server is needed to build the system
+        -> responsive ui shold be needed
+        -> suppoerts the payments by third party payment gateway to support all type of payments
+        -> comments and ratings of the movie
+        -> movie information, trailers.......
+        -> send ticket copy
+        -> sms and notification should be sended to the customer.
+
+Database:- 
+           -> need transactions
+           -> faster search
+           -> need to run queries
+                   

@@ -1,0 +1,26 @@
+import React from "react";
+import { Switch, Route, Redirect } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import LoginPage from "./pages/LoginPage";
+import VideoDetail from "./pages/VideoDetail";
+import HomePage from "./pages/HomePage";
+import SearchResultPage from "./pages/SearchResultPage";
+import "./App.css";
+import Search from "./components/Search";
+
+function App() {
+  return (
+    <div className="App">
+      <Navbar />
+      <Search />
+      <Switch>
+        <Route exact path="/" component={HomePage} />
+        <Route exact path="/login" component={LoginPage} />
+        <Route exact path="/videos/:videoId" component={VideoDetail} />
+        <Route exact path="/search/:searchQuery" component={SearchResultPage} />
+        <Redirect to="/" />
+      </Switch>
+    </div>
+  );
+}
+export default App;

@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,KAAK,CAAC;EACJ,KAAK,EAAE,GAAG;EACV,MAAM,EAAE,IAAI;EACZ,MAAM,EAAE,KAAK;CACd;;AAED,AAAA,KAAK,CAAC,KAAK,CAAA;EACT,MAAM,EAAE,MAAM;EACd,OAAO,EAAE,MAAM;CAChB",
+    "sources": [
+        "LoginForm.module.scss"
+    ],
+    "names": [],
+    "file": "LoginForm.module.css"
+}

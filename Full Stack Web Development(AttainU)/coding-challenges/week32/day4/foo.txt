@@ -1,0 +1,9 @@
+Output will be:-
+outer func: this.foo = bar
+outer func: self.foo = bar
+inner func: this.foo = undefined
+inner func: self.foo = bar
+
+In the inner function call / closure, this.foo is undefined and self.foo == "bar" because it no longer refers to myObject.
+in the inner function "this" is "window", so this.foo is undefined, like window.foo
+but, "self" keeps the reference to the "myObject", so you can get it's "foo", like "myObject.foo"

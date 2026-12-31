@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f6fa;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    margin: 50px auto;
+    max-width: 550px;
+    text-align: center;
+}
+
+h1 {
+    font-weight: 200;
+}
+
+h1.rick {
+    font-weight: 600;
+}
+
+p {
+    color: hsl(229, 6%, 66%);
+}
+
+.container {
+    display: flex;
+    margin: 0 auto;
+    max-width: 1140px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.card {
+    background-color: #fff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05), 0 6px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    width: 350px;
+    margin: 15px;
+    padding: 30px; 
+    position: relative;
+    overflow: hidden;
+}
+
+.card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 5px;
+    width: 100%;
+}
+
+.card-cyan::after {
+    background-color: hsl(180, 62%, 55%);
+}
+
+.card-red::after {
+    background-color: hsl(0, 78%, 62%);
+}
+
+
+
+.card-blue::after {
+    background-color: hsl(212, 86%, 64%);
+}
+
+.card-orange::after {
+    background-color: hsl(34, 97%, 64%);
+}
+
+.card-push {
+    transform: translateY(50%);
+}
+
+.card h2 {
+    margin: 0;
+}
+
+.card svg {
+    display: block;
+    margin-left: auto;
+}
+
+.card p {
+    margin: 15px 0px 30px;
+}
+

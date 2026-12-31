@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,MAAM,CAAA,AAAA,IAAC,CAAK,GAAG,AAAR,EAAU;EACf,KAAK,EAAE,GAAG;CACX",
+    "sources": [
+        "SymbolGrid.module.scss"
+    ],
+    "names": [],
+    "file": "SymbolGrid.module.css"
+}

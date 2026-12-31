@@ -1,0 +1,31 @@
+/*Span Tags */
+span{
+   background-color: aqua;
+}
+
+/*Class Selectors */
+
+.superman{
+    width:100px;
+}
+ /* Immediate sibling */
+#holaamigos +h3{
+    color:green;
+}
+
+/*Class Selectors */
+.container span{
+        background-color: red;
+
+}
+
+/* CSS Specificity */
+.super{
+    color:red;
+}
+#semisuper{
+    color:greenyellow;
+}
+a{
+    color:sienna !important;
+}

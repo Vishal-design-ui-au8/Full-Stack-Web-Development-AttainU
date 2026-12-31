@@ -1,0 +1,29 @@
+Componet design for facebook messenger:-
+                -> At the high level At the high level our system needs to handle the following use cases:
+                   i)Receive incoming messages and deliver outgoing messages.
+                   ii)Store and retrieve messages from the database.
+                   iii)Keep a record of which user is online or has gone offline, and notify all the relevant users about these status changes
+
+
+                Messages Handling:- 
+                                    i)How would we efficiently send/receive messages?
+                                        ->To send messages, a user needs to connect to the server and post messages for the other users. To get a message from the server, the user has two options:
+                                            ->Pull model: Users can periodically ask the server if there are any new messages for them.
+                                            ->Push model: Users can keep a connection open with the server and can depend upon the server to notify them whenever there are new messages.
+                                            ->How many chat servers we need?❏Let’s plan for 500 million connections at any time.
+                                            ->Assuming a modern server can handle 50K concurrent connections at any time, we would need 10K such servers   
+                                     ->We can store a timestamp with each message, which is the time the message is received by the server
+
+
+               Storing and retrieving the messages from the database:- 
+                                    i)We need to have a database that can support a very high rate of small updates and also fetch a range of records quickly.
+                                    ii)We cannot use RDBMS like MySQL or NoSQL like MongoDB because we cannot afford to read/write a row from the database every time a user receives/sends a message.
+                                    iii)This will not only make the basic operations of our service run with high latency, but also create a huge load on databases.
+                                    iv)Both of our requirements can be easily met with a wide-column database  
+
+                Managing user’s status:- 
+                                   -> We need to keep track of user’s online/offline status and notify all the relevant users whenever a status change happens.
+                                        i)Whenever a client starts the app, it can pull the current status of all users in their friends’ list.
+                                        ii)Whenever a user sends a message to another user that has gone offline, we can send a failure to the sender and update the status on the client.
+                                        iii)Whenever a user comes online, the server can always broadcast that status with a delay of a few seconds to see if the user does not go offline immediately.
+                                        iv)Whenever the client starts a new chat with another user, we can pull the status at that time.                                        

@@ -1,0 +1,19 @@
+Components to design a twitter:-
+
+     -> User should be able to tweet in just a few seconds
+     -> There will be three types of timeline in twitter:-
+        i)user timeline:- user see own tweets on their profile
+        ii)home timeline:- when the user follow the tweets will be displayed from people
+        iii)search timeline:- user can search people or tweets related to that particular word
+
+     Architecture:-
+        i)User timeleine:- Generally we get the user timeline from user_id and matching that in the tweet table and then get all the tweets made by the user
+                           this is done by sorting the date and time and then display the information getting from database.as it wont work always
+                           Here we use caching layer we will save the data for user timeline in Redis.
+                           so to visit a user timeline they can get all the tweets made by user much faster from Redis not from DB always   
+
+        ii)Home timeline:- user hometimeline contains all the latest tweets of the user and the pages that user follows
+                           we can fetch the users by all the latest tweets, which user folllowing then merge all the tweets sort by date and time and display
+                           it on hometimeline 
+        iii)Searching:- searching is a real time thing for tweets and tags.The tweet will split into tags, words and indexed and done at a big table
+                        each word has the reference to all the tweets index is a string matching                                      

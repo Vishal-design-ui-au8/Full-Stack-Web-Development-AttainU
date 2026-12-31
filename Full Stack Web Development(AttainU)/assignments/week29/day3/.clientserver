@@ -1,0 +1,4 @@
+client server architecture:-  architecture of a computer network in which many clients (remote processors) request and receive service from a host computer or server.
+                              Client computers provide an interface to allow a computer user to request services of the server and to display the results the server returns
+                              This type of architecture has one or more client computers connected to a central server over a network or internet connection
+                              Client/server architecture works when the client computer sends a resource or process request to the server over the network connection, which is then processed and delivered to the client

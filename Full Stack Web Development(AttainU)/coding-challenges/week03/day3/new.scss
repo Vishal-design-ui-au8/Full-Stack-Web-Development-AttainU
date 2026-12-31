@@ -1,0 +1,66 @@
+//Converted scss nesting 
+a {
+    text-decoration: none;
+    &::hover {
+    text-decoration: underline;
+}
+}
+
+//Converted scss mixin
+@mixin border-radius ($r) {
+    border-radius: $r;
+    -webkit-border-radius: $r;
+    -moz-border-radius: $r;
+    -ms-border-radius: $r;
+
+}
+.box-square { @include border-radius(0);
+}
+
+@mixin border-radius ($r) {
+     border-radius: $r;
+    -webkit-border-radius: $r;
+    -moz-border-radius: $r;
+    -ms-border-radius: $r;
+}
+.box-rounded { @include border-radius(0);}
+
+//Converted scss nesting
+nav {
+    ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    li {
+        display: inline-block;
+    }
+
+    a {
+        display: block;
+        padding: 6px 12px;
+        text-decoration: none;
+
+}
+}
+
+
+//Converted scss @extend
+%success{
+    border: 1px solid #ccc;
+    padding: 10px;
+    color: #333;
+}
+.success{
+    @extend %success;
+    border-color: green;
+}
+.error {
+    @extend %success;
+    border-color: red;
+}
+.warning {
+    @extend %success;
+    border-color: yellow;
+}

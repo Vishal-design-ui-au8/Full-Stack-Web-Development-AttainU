@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage</title>
+</head>
+<body>
+<form>
+    <fieldset>
+        <h1><b>Register</b></h1>
+        <label for="fname"><b>First name:</b></label>
+        <input type="text" id="fname" name="fname" required> 
+        <label for="lname"><b>Last name:</b></label>
+        <input type="text" id="lname" name="lname" required><br>
+        <input type="radio" id="male" name="gender" value="male" >
+        <label for="male"><b>Male</b></label>
+        <input type="radio" id="female" name="gender" value="female" >
+        <label for="female"><b>Female</b></label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other"><b>Other</b></label><br>
+        <label for="username"><b>Username:</b></label>
+        <input type="text" id="username" name="username" required>
+        <label for="pass"><b>Password (8 characters minimum):</b></label>
+        <input type="password" id="pass" name="password"
+               minlength="8" required><br>
+        <label for="birthday"><b>Birthday:</b></label>
+        <input type="date" id="birthday" name="birthday"><br>
+        <input type="checkbox" id="terms and conditions" name="terms and conditions" value="agree" >
+        <label for="terms and conditions"><b>I agree to the terms and conditions</b></label><br>
+        <input type="submit" value="Submit">
+    </fieldset>
+</form>
+</body>
+</html>

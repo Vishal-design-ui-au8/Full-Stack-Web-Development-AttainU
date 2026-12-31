@@ -1,0 +1,21 @@
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.container > section {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.products {
+  width: 64%;
+}
+
+.total {
+  margin: 1rem;
+  border: solid black 1px;
+  padding: 1rem;
+  width: 30%;
+}
+/*# sourceMappingURL=Cart.module.css.map */

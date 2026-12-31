@@ -1,0 +1,17 @@
+.review__container {
+  border: solid black 1px;
+  border-radius: 12%;
+  width: 27%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 2rem;
+}
+
+.review__user {
+  display: flex;
+  justify-content: space-around;
+  img {
+      border-radius: 50%;
+  }
+}

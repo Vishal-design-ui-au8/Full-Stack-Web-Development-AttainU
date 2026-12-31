@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    font-family: Montserrat, sans-serif;
+}
+
+
+
+section {
+    height: 100vh;
+    text-align: center;
+}
+
+section#home {
+    background: #006666;
+}
+
+section#about {
+    background: #b33939;
+ 
+}
+
+section#Movies {
+    background: #2e77c1; 
+}
+  
+
+.navbar {
+     width: 100%;
+     height: 100px;
+     background-color: rgb(216, 210, 210);
+     position: relative;
+}
+
+.navlist {
+    position: absolute;
+    right: 20px;
+    top: 40px;
+    list-style: none;
+}
+
+.navitem {
+    display: inline-block;  
+    margin: 10px;
+} 
+
+.navitem a{
+    text-decoration: none;
+
+}
+
+.scrolltop {
+    position: fixed;
+    bottom: 0;
+    right: 2rem;
+}
+
+.logo {
+    display: inline-block;
+    margin-left: auto;
+    margin-right: auto;
+    height: 20px;
+}
+
+#images {
+    text-align: center;
+}

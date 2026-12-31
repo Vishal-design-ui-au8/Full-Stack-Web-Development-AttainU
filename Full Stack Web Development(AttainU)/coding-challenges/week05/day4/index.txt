@@ -1,0 +1,5 @@
+In this program, we have defined a function Adder(firstNumber),that takes a single argument firstNumber,and returns a new function.
+The function it returns takes a single argument secondNumber and returns the sum of firstNumber and secondNumber.
+add6 and add7 are both closures.They share the same function body definition, but add6 will store firstNumber as 6 and add7 will store 
+firstNumber as 7. The numbers will be stored in firstNumber until the secondNumber function is called by the user.If the function is call by the
+user then you should create variable in inner function

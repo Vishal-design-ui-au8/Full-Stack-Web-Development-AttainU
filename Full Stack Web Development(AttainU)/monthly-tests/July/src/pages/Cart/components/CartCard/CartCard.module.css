@@ -1,0 +1,15 @@
+.container {
+  width: 100%;
+  border: solid 1px black;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.container strong {
+  margin: 0 1rem;
+}
+
+.btn__container span, .btn__container button {
+  margin: 0 0.5rem;
+}
+/*# sourceMappingURL=CartCard.module.css.map */

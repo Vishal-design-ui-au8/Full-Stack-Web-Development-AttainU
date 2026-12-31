@@ -1,0 +1,11 @@
+.form {
+  width: 50%;
+  margin: auto;
+  height: 500px;
+}
+
+.form input {
+  margin: 0 6rem;
+  padding: 0.4rem;
+}
+/*# sourceMappingURL=LoginForm.module.css.map */

@@ -1,0 +1,5 @@
+Convert to Postgresql
+Now that you have the resources to convert any application which was using MongoDB
+into postgresql, convert the application which you have implemented in mongodb to
+postgresql as this assignment.
+All the queries and database schemas should be in postgresql.
